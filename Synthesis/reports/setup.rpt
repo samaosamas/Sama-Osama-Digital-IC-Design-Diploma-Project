@@ -1,0 +1,308 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : SYS_TOP
+Version: K-2015.06
+Date   : Sun Sep 28 19:44:57 2025
+****************************************
+
+Operating Conditions: scmetro_tsmc_cl013g_rvt_ss_1p08v_125c   Library: scmetro_tsmc_cl013g_rvt_ss_1p08v_125c
+Wire Load Model Mode: top
+
+  Startpoint: regfile/Reg_File_reg[1][7]
+              (rising edge-triggered flip-flop clocked by REF_CLK)
+  Endpoint: alu/ARITH/Arith_OUT_reg[9]
+            (rising edge-triggered flip-flop clocked by ALU_CLK)
+  Path Group: ALU_CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock REF_CLK (rise edge)                               0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  regfile/Reg_File_reg[1][7]/CK (DFFRQX2M)                0.00       0.00 r
+  regfile/Reg_File_reg[1][7]/Q (DFFRQX2M)                 0.58       0.58 f
+  regfile/Reg1[7] (Regfile_8x16_DATA_WIDTH8_ADDR_WIDTH4)
+                                                          0.00       0.58 f
+  alu/B[7] (ALU_TOP_IN_DATA_WIDTH8_ARITHMETIC_WIDTH16_LOGIC_WIDTH8_SHIFT_WIDTH8_CMP_WIDTH2)
+                                                          0.00       0.58 f
+  alu/ARITH/B[7] (ARITHMETIC_UNIT_IN_DATA_WIDTH8_OUT_DATA_WIDTH16)
+                                                          0.00       0.58 f
+  alu/ARITH/div_34/b[7] (ARITHMETIC_UNIT_IN_DATA_WIDTH8_OUT_DATA_WIDTH16_DW_div_tc_0)
+                                                          0.00       0.58 f
+  alu/ARITH/div_34/U1/Y (INVX6M)                          0.18       0.76 r
+  alu/ARITH/div_34/U3/Y (XOR2X2M)                         0.31       1.07 r
+  alu/ARITH/div_34/U78/Y (AND2X1M)                        0.21       1.28 r
+  alu/ARITH/div_34/U43/Y (AND2X2M)                        0.13       1.41 r
+  alu/ARITH/div_34/U72/Y (AND2X1M)                        0.14       1.56 r
+  alu/ARITH/div_34/U11/Y (AND2X2M)                        0.13       1.69 r
+  alu/ARITH/div_34/U41/Y (AND2X2M)                        0.13       1.82 r
+  alu/ARITH/div_34/U64/Y (NAND3BX1M)                      0.12       1.94 f
+  alu/ARITH/div_34/U63/Y (AND3X1M)                        0.27       2.22 f
+  alu/ARITH/div_34/U2/Y (AND2X2M)                         0.17       2.38 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_7_1/CO (ADDFXLM)
+                                                          0.40       2.78 f
+  alu/ARITH/div_34/U67/Y (AND2X1M)                        0.24       3.02 f
+  alu/ARITH/div_34/U66/Y (CLKMX2X2M)                      0.23       3.25 r
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_6_1/CO (ADDFX2M)
+                                                          0.49       3.74 r
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_6_2/CO (ADDFXLM)
+                                                          0.22       3.96 r
+  alu/ARITH/div_34/U71/Y (AND2X1M)                        0.26       4.23 r
+  alu/ARITH/div_34/U36/Y (MX2X2M)                         0.25       4.47 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_5_1/CO (ADDFX2M)
+                                                          0.45       4.92 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_5_2/CO (ADDFX2M)
+                                                          0.33       5.25 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_5_3/CO (ADDFXLM)
+                                                          0.29       5.54 f
+  alu/ARITH/div_34/U75/Y (AND2X1M)                        0.27       5.81 f
+  alu/ARITH/div_34/U37/Y (MX2X2M)                         0.21       6.02 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_4_1/CO (ADDFX2M)
+                                                          0.45       6.47 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_4_2/CO (ADDFX2M)
+                                                          0.33       6.79 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_4_3/CO (ADDFX2M)
+                                                          0.33       7.12 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_4_4/CO (ADDFXLM)
+                                                          0.30       7.42 f
+  alu/ARITH/div_34/U5/Y (AND2X2M)                         0.22       7.65 f
+  alu/ARITH/div_34/U38/Y (MX2X2M)                         0.19       7.84 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_3_1/CO (ADDFX2M)
+                                                          0.45       8.29 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_3_2/CO (ADDFX2M)
+                                                          0.33       8.61 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_3_3/CO (ADDFX2M)
+                                                          0.33       8.94 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_3_4/CO (ADDFX2M)
+                                                          0.32       9.26 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_3_5/CO (ADDFHX1M)
+                                                          0.25       9.51 f
+  alu/ARITH/div_34/U10/Y (AND2X2M)                        0.23       9.74 f
+  alu/ARITH/div_34/U39/Y (MX2X2M)                         0.20       9.94 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_2_1/CO (ADDFX2M)
+                                                          0.45      10.39 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_2_2/CO (ADDFX2M)
+                                                          0.33      10.71 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_2_3/CO (ADDFX2M)
+                                                          0.33      11.04 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_2_4/CO (ADDFX2M)
+                                                          0.32      11.36 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_2_5/CO (ADDFHX1M)
+                                                          0.27      11.63 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_2_6/CO (ADDFX2M)
+                                                          0.45      12.09 f
+  alu/ARITH/div_34/U40/Y (MX2X2M)                         0.22      12.31 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_1_1/CO (ADDFX2M)
+                                                          0.45      12.76 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_1_2/CO (ADDFX2M)
+                                                          0.33      13.09 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_1_3/CO (ADDFX2M)
+                                                          0.33      13.41 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_1_4/CO (ADDFX2M)
+                                                          0.33      13.74 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_1_5/CO (ADDFX2M)
+                                                          0.33      14.07 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_1_6/CO (ADDFXLM)
+                                                          0.31      14.38 f
+  alu/ARITH/div_34/U49/Y (OR2X2M)                         0.30      14.68 f
+  alu/ARITH/div_34/U42/Y (MX2X2M)                         0.20      14.87 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_0_1/CO (ADDFX2M)
+                                                          0.45      15.32 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_0_2/CO (ADDFX2M)
+                                                          0.33      15.65 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_0_3/CO (ADDFX2M)
+                                                          0.33      15.98 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_0_4/CO (ADDFX2M)
+                                                          0.33      16.31 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_0_5/CO (ADDFX2M)
+                                                          0.33      16.63 f
+  alu/ARITH/div_34/u_div/u_fa_PartRem_1_0_6/CO (ADDFXLM)
+                                                          0.31      16.95 f
+  alu/ARITH/div_34/U45/Y (CLKINVX2M)                      0.07      17.01 r
+  alu/ARITH/div_34/U50/Y (NAND2X2M)                       0.06      17.08 f
+  alu/ARITH/div_34/U60/Y (CLKXOR2X2M)                     0.18      17.26 f
+  alu/ARITH/div_34/u_div/u_ha_QInc_0/CO (ADDHX1M)         0.21      17.46 f
+  alu/ARITH/div_34/u_div/u_ha_QInc_1/CO (ADDHX1M)         0.19      17.66 f
+  alu/ARITH/div_34/u_div/u_ha_QInc_2/CO (ADDHX1M)         0.19      17.85 f
+  alu/ARITH/div_34/u_div/u_ha_QInc_3/CO (ADDHX1M)         0.19      18.04 f
+  alu/ARITH/div_34/u_div/u_ha_QInc_4/CO (ADDHX1M)         0.19      18.24 f
+  alu/ARITH/div_34/u_div/u_ha_QInc_5/CO (ADDHX1M)         0.19      18.43 f
+  alu/ARITH/div_34/u_div/u_ha_QInc_6/CO (ADDHX1M)         0.19      18.62 f
+  alu/ARITH/div_34/u_div/u_ha_QInc_7/CO (ADDHX1M)         0.19      18.82 f
+  alu/ARITH/div_34/u_div/u_ha_QInc_8/Y (XOR2X2M)          0.16      18.98 f
+  alu/ARITH/div_34/quotient[8] (ARITHMETIC_UNIT_IN_DATA_WIDTH8_OUT_DATA_WIDTH16_DW_div_tc_0)
+                                                          0.00      18.98 f
+  alu/ARITH/U29/Y (AOI222X1M)                             0.32      19.30 r
+  alu/ARITH/U28/Y (NAND2BX2M)                             0.20      19.51 r
+  alu/ARITH/U8/Y (OAI2BB1XLM)                             0.08      19.59 f
+  alu/ARITH/Arith_OUT_reg[9]/D (DFFRQX2M)                 0.00      19.59 f
+  data arrival time                                                 19.59
+
+  clock ALU_CLK (rise edge)                              20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.20      19.80
+  alu/ARITH/Arith_OUT_reg[9]/CK (DFFRQX2M)                0.00      19.80 r
+  library setup time                                     -0.16      19.64
+  data required time                                                19.64
+  --------------------------------------------------------------------------
+  data required time                                                19.64
+  data arrival time                                                -19.59
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.05
+
+
+  Startpoint: fifo/Write/Wbin_reg[0]
+              (rising edge-triggered flip-flop clocked by REF_CLK)
+  Endpoint: cntrl/current_state_reg[1]
+            (rising edge-triggered flip-flop clocked by REF_CLK)
+  Path Group: REF_CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock REF_CLK (rise edge)                               0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  fifo/Write/Wbin_reg[0]/CK (DFFRQX2M)                    0.00       0.00 r
+  fifo/Write/Wbin_reg[0]/Q (DFFRQX2M)                     0.57       0.57 f
+  fifo/Write/U11/Y (NAND2X2M)                             0.16       0.73 r
+  fifo/Write/U6/Y (CLKXOR2X2M)                            0.25       0.99 f
+  fifo/Write/U12/Y (XOR3XLM)                              0.51       1.49 f
+  fifo/Write/U13/Y (NAND4X2M)                             0.14       1.63 r
+  fifo/Write/U5/Y (INVX2M)                                0.07       1.70 f
+  fifo/Write/FULL (FIFO_WR_PTR_WIDTH4)                    0.00       1.70 f
+  fifo/FULL (ASYNC_FIFO_DATA_WIDTH8_FIFO_DEPTH8_PTR_WIDTH4)
+                                                          0.00       1.70 f
+  cntrl/FIFO_FULL (SYS_CTRL_DATA_WIDTH8_ALU_OUT_WIDTH16)
+                                                          0.00       1.70 f
+  cntrl/U37/Y (NOR3X2M)                                   0.30       1.99 r
+  cntrl/U15/Y (INVX2M)                                    0.18       2.17 f
+  cntrl/U43/Y (NOR2X2M)                                   0.32       2.49 r
+  cntrl/U34/Y (NOR4BX1M)                                  0.18       2.68 f
+  cntrl/U38/Y (NOR4BX1M)                                  0.37       3.05 r
+  cntrl/U16/Y (NAND3X2M)                                  0.16       3.21 f
+  cntrl/U44/Y (OAI221X1M)                                 0.09       3.30 r
+  cntrl/current_state_reg[1]/D (DFFRQX2M)                 0.00       3.30 r
+  data arrival time                                                  3.30
+
+  clock REF_CLK (rise edge)                              20.00      20.00
+  clock network delay (ideal)                             0.00      20.00
+  clock uncertainty                                      -0.20      19.80
+  cntrl/current_state_reg[1]/CK (DFFRQX2M)                0.00      19.80 r
+  library setup time                                     -0.33      19.47
+  data required time                                                19.47
+  --------------------------------------------------------------------------
+  data required time                                                19.47
+  data arrival time                                                 -3.30
+  --------------------------------------------------------------------------
+  slack (MET)                                                       16.17
+
+
+  Startpoint: UART_RX_IN (input port clocked by UART_CLK)
+  Endpoint: uart/uart_rx/fsm/frame_end_reg
+            (rising edge-triggered flip-flop clocked by RX_CLK)
+  Path Group: RX_CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock UART_CLK (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                   54.25      54.25 f
+  UART_RX_IN (in)                                         0.03      54.28 f
+  uart/RX_IN_S (UART_TOP_DATA_WIDTH8)                     0.00      54.28 f
+  uart/uart_rx/RX_IN (UART_RX_TOP_DATA_WIDTH8)            0.00      54.28 f
+  uart/uart_rx/fsm/RX_IN (UART_RX_FSM)                    0.00      54.28 f
+  uart/uart_rx/fsm/U11/Y (OAI32X1M)                       0.14      54.41 r
+  uart/uart_rx/fsm/U10/Y (AOI22X1M)                       0.13      54.54 f
+  uart/uart_rx/fsm/U9/Y (OAI2B2X1M)                       0.23      54.77 r
+  uart/uart_rx/fsm/U4/Y (AOI2B1X1M)                       0.22      54.99 r
+  uart/uart_rx/fsm/frame_end_reg/D (DFFRX1M)              0.00      54.99 r
+  data arrival time                                                 54.99
+
+  clock RX_CLK (rise edge)                              271.27     271.27
+  clock network delay (ideal)                             0.00     271.27
+  clock uncertainty                                      -0.20     271.07
+  uart/uart_rx/fsm/frame_end_reg/CK (DFFRX1M)             0.00     271.07 r
+  library setup time                                     -0.25     270.82
+  data required time                                               270.82
+  --------------------------------------------------------------------------
+  data required time                                               270.82
+  data arrival time                                                -54.99
+  --------------------------------------------------------------------------
+  slack (MET)                                                      215.83
+
+
+  Startpoint: uart/uart_tx/fsm/current_state_reg[0]
+              (rising edge-triggered flip-flop clocked by TX_CLK)
+  Endpoint: UART_TX_O (output port clocked by TX_CLK)
+  Path Group: TX_CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock TX_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  uart/uart_tx/fsm/current_state_reg[0]/CK (DFFRQX2M)     0.00       0.00 r
+  uart/uart_tx/fsm/current_state_reg[0]/Q (DFFRQX2M)      0.51       0.51 f
+  uart/uart_tx/fsm/U6/Y (XNOR2X2M)                        0.18       0.68 f
+  uart/uart_tx/fsm/U5/Y (NAND2X2M)                        0.09       0.78 r
+  uart/uart_tx/fsm/mux_sel[1] (UART_TX_FSM_DATA_WIDTH8)
+                                                          0.00       0.78 r
+  uart/uart_tx/mux/mux_sel[1] (UART_TX_MUX)               0.00       0.78 r
+  uart/uart_tx/mux/U4/Y (OAI21X2M)                        0.07       0.85 f
+  uart/uart_tx/mux/U3/Y (OAI2BB1X2M)                      0.58       1.43 r
+  uart/uart_tx/mux/TX_OUT (UART_TX_MUX)                   0.00       1.43 r
+  uart/uart_tx/TX_OUT (UART_TX_TOP_DATA_WIDTH8)           0.00       1.43 r
+  uart/TX_OUT_S (UART_TOP_DATA_WIDTH8)                    0.00       1.43 r
+  UART_TX_O (out)                                         0.00       1.43 r
+  data arrival time                                                  1.43
+
+  clock TX_CLK (rise edge)                             8680.54    8680.54
+  clock network delay (ideal)                             0.00    8680.54
+  clock uncertainty                                      -0.20    8680.34
+  output external delay                                 -54.25    8626.09
+  data required time                                              8626.09
+  --------------------------------------------------------------------------
+  data required time                                              8626.09
+  data arrival time                                                 -1.43
+  --------------------------------------------------------------------------
+  slack (MET)                                                     8624.66
+
+
+  Startpoint: uart/uart_rx/stp_chk/stp_error_reg
+              (rising edge-triggered flip-flop clocked by RX_CLK)
+  Endpoint: framing_error
+            (output port clocked by UART_CLK)
+  Path Group: UART_CLK
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock RX_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  uart/uart_rx/stp_chk/stp_error_reg/CK (DFFRX2M)         0.00       0.00 r
+  uart/uart_rx/stp_chk/stp_error_reg/Q (DFFRX2M)          1.02       1.02 r
+  uart/uart_rx/stp_chk/stp_error (Stop_Check)             0.00       1.02 r
+  uart/uart_rx/framing_error (UART_RX_TOP_DATA_WIDTH8)
+                                                          0.00       1.02 r
+  uart/framing_error (UART_TOP_DATA_WIDTH8)               0.00       1.02 r
+  framing_error (out)                                     0.00       1.02 r
+  data arrival time                                                  1.02
+
+  clock UART_CLK (rise edge)                            271.27     271.27
+  clock network delay (ideal)                             0.00     271.27
+  clock uncertainty                                      -0.20     271.07
+  output external delay                                 -54.25     216.81
+  data required time                                               216.81
+  --------------------------------------------------------------------------
+  data required time                                               216.81
+  data arrival time                                                 -1.02
+  --------------------------------------------------------------------------
+  slack (MET)                                                      215.79
+
+
+1

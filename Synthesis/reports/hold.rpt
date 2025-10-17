@@ -1,0 +1,165 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay min
+        -max_paths 1
+Design : SYS_TOP
+Version: K-2015.06
+Date   : Sun Sep 28 19:44:57 2025
+****************************************
+
+Operating Conditions: scmetro_tsmc_cl013g_rvt_ff_1p32v_m40c   Library: scmetro_tsmc_cl013g_rvt_ff_1p32v_m40c
+Wire Load Model Mode: top
+
+  Startpoint: alu/start_reg_reg
+              (rising edge-triggered flip-flop clocked by ALU_CLK)
+  Endpoint: alu/OUT_VALID_reg
+            (rising edge-triggered flip-flop clocked by ALU_CLK)
+  Path Group: ALU_CLK
+  Path Type: min
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock ALU_CLK (rise edge)                0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  alu/start_reg_reg/CK (DFFRX1M)           0.00       0.00 r
+  alu/start_reg_reg/Q (DFFRX1M)            0.47       0.47 f
+  alu/OUT_VALID_reg/D (DFFRQX2M)           0.00       0.47 f
+  data arrival time                                   0.47
+
+  clock ALU_CLK (rise edge)                0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  clock uncertainty                        0.10       0.10
+  alu/OUT_VALID_reg/CK (DFFRQX2M)          0.00       0.10 r
+  library hold time                       -0.03       0.07
+  data required time                                  0.07
+  -----------------------------------------------------------
+  data required time                                  0.07
+  data arrival time                                  -0.47
+  -----------------------------------------------------------
+  slack (MET)                                         0.40
+
+
+  Startpoint: data_sync/multisync_flop_reg[0]
+              (rising edge-triggered flip-flop clocked by REF_CLK)
+  Endpoint: data_sync/multisync_flop_reg[1]
+            (rising edge-triggered flip-flop clocked by REF_CLK)
+  Path Group: REF_CLK
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock REF_CLK (rise edge)                               0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  data_sync/multisync_flop_reg[0]/CK (DFFRQX2M)           0.00       0.00 r
+  data_sync/multisync_flop_reg[0]/Q (DFFRQX2M)            0.46       0.46 f
+  data_sync/multisync_flop_reg[1]/D (DFFRQX1M)            0.00       0.46 f
+  data arrival time                                                  0.46
+
+  clock REF_CLK (rise edge)                               0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  data_sync/multisync_flop_reg[1]/CK (DFFRQX1M)           0.00       0.10 r
+  library hold time                                       0.00       0.10
+  data required time                                                 0.10
+  --------------------------------------------------------------------------
+  data required time                                                 0.10
+  data arrival time                                                 -0.46
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.36
+
+
+  Startpoint: uart/uart_rx/deser/P_DATA_reg[7]
+              (rising edge-triggered flip-flop clocked by RX_CLK)
+  Endpoint: uart/uart_rx/deser/P_DATA_reg[6]
+            (rising edge-triggered flip-flop clocked by RX_CLK)
+  Path Group: RX_CLK
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock RX_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  uart/uart_rx/deser/P_DATA_reg[7]/CK (DFFRX1M)           0.00       0.00 r
+  uart/uart_rx/deser/P_DATA_reg[7]/QN (DFFRX1M)           0.34       0.34 r
+  uart/uart_rx/deser/U7/Y (OAI22X1M)                      0.07       0.41 f
+  uart/uart_rx/deser/P_DATA_reg[6]/D (DFFRX1M)            0.00       0.41 f
+  data arrival time                                                  0.41
+
+  clock RX_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  uart/uart_rx/deser/P_DATA_reg[6]/CK (DFFRX1M)           0.00       0.10 r
+  library hold time                                      -0.02       0.08
+  data required time                                                 0.08
+  --------------------------------------------------------------------------
+  data required time                                                 0.08
+  data arrival time                                                 -0.41
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.33
+
+
+  Startpoint: uart/uart_tx/serializer/data_reg_reg[0]
+              (rising edge-triggered flip-flop clocked by TX_CLK)
+  Endpoint: uart/uart_tx/serializer/Ser_Data_reg
+            (rising edge-triggered flip-flop clocked by TX_CLK)
+  Path Group: TX_CLK
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock TX_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  uart/uart_tx/serializer/data_reg_reg[0]/CK (DFFRX1M)
+                                                          0.00       0.00 r
+  uart/uart_tx/serializer/data_reg_reg[0]/QN (DFFRX1M)
+                                                          0.36       0.36 r
+  uart/uart_tx/serializer/U28/Y (NOR2X2M)                 0.05       0.41 f
+  uart/uart_tx/serializer/Ser_Data_reg/D (DFFRQX2M)       0.00       0.41 f
+  data arrival time                                                  0.41
+
+  clock TX_CLK (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  uart/uart_tx/serializer/Ser_Data_reg/CK (DFFRQX2M)      0.00       0.10 r
+  library hold time                                      -0.02       0.08
+  data required time                                                 0.08
+  --------------------------------------------------------------------------
+  data required time                                                 0.08
+  data arrival time                                                 -0.41
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.33
+
+
+  Startpoint: rst_sync2/SYNC_RST_reg_reg[0]/CK
+              (internal path startpoint clocked by UART_CLK)
+  Endpoint: rst_sync2/SYNC_RST_reg_reg[1]
+            (rising edge-triggered flip-flop clocked by UART_CLK)
+  Path Group: UART_CLK
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock UART_CLK (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                    0.00       0.00 r
+  rst_sync2/SYNC_RST_reg_reg[0]/CK (DFFRQX2M)             0.00       0.00 r
+  rst_sync2/SYNC_RST_reg_reg[0]/Q (DFFRQX2M)              0.46       0.46 f
+  rst_sync2/SYNC_RST_reg_reg[1]/D (DFFRQX2M)              0.00       0.46 f
+  data arrival time                                                  0.46
+
+  clock UART_CLK (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  rst_sync2/SYNC_RST_reg_reg[1]/CK (DFFRQX2M)             0.00       0.10 r
+  library hold time                                      -0.02       0.08
+  data required time                                                 0.08
+  --------------------------------------------------------------------------
+  data required time                                                 0.08
+  data arrival time                                                 -0.46
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.38
+
+
+1

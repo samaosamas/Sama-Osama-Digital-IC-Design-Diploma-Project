@@ -1,0 +1,18 @@
+Info:  Net i:/WORK/ARITHMETIC_UNIT_IN_DATA_WIDTH8_OUT_DATA_WIDTH16_DW_div_tc_0/remainder[7] is undriven.
+Info:  Net i:/WORK/ARITHMETIC_UNIT_IN_DATA_WIDTH8_OUT_DATA_WIDTH16_DW_div_tc_0/remainder[6] is undriven.
+Info:  Net i:/WORK/ARITHMETIC_UNIT_IN_DATA_WIDTH8_OUT_DATA_WIDTH16_DW_div_tc_0/remainder[5] is undriven.
+Info:  Net i:/WORK/ARITHMETIC_UNIT_IN_DATA_WIDTH8_OUT_DATA_WIDTH16_DW_div_tc_0/remainder[4] is undriven.
+Info:  Net i:/WORK/ARITHMETIC_UNIT_IN_DATA_WIDTH8_OUT_DATA_WIDTH16_DW_div_tc_0/remainder[3] is undriven.
+Info:  Net i:/WORK/ARITHMETIC_UNIT_IN_DATA_WIDTH8_OUT_DATA_WIDTH16_DW_div_tc_0/remainder[2] is undriven.
+Info:  Net i:/WORK/ARITHMETIC_UNIT_IN_DATA_WIDTH8_OUT_DATA_WIDTH16_DW_div_tc_0/remainder[1] is undriven.
+Info:  Net i:/WORK/ARITHMETIC_UNIT_IN_DATA_WIDTH8_OUT_DATA_WIDTH16_DW_div_tc_0/remainder[0] is undriven.
+Info:  Net i:/WORK/ARITHMETIC_UNIT_IN_DATA_WIDTH8_OUT_DATA_WIDTH16_DW_div_tc_0/divide_by_0 is undriven.
+Info:  Net i:/WORK/ARITHMETIC_UNIT_IN_DATA_WIDTH8_OUT_DATA_WIDTH16_DW01_sub_0/CO is undriven.
+Info:  Net i:/WORK/ARITHMETIC_UNIT_IN_DATA_WIDTH8_OUT_DATA_WIDTH16_DW01_add_0/CO is undriven.
+Info:  Net i:/WORK/ARITHMETIC_UNIT_IN_DATA_WIDTH8_OUT_DATA_WIDTH16_DW01_add_1/CO is undriven.
+Info:  guide_uniquify 97 (Line: 704)  Cannot find object "rx_clk_div/U16" in design 'SYS_TOP'.
+Info:  SVF Operation 97 (Line: 704) - uniquify.  Status: rejected
+Info:  guide_uniquify 97 (Line: 704)  Cannot find object "tx_clk_div/U16" in design 'SYS_TOP'.
+Info:  guide_uniquify 100 (Line: 727)  Cannot find object "alu/ARITH/dp_cluster_0/mult_31" in design 'SYS_TOP'.
+Info:  Pre-verification of r:/WORK/ARITHMETIC_UNIT_IN_DATA_WIDTH8_OUT_DATA_WIDTH16/div_34 SUCCEEDED.
+Info:  Pre-verification of r:/WORK/ARITHMETIC_UNIT_IN_DATA_WIDTH8_OUT_DATA_WIDTH16/mult_31 SUCCEEDED.

@@ -1,0 +1,48 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay min
+        -max_paths 1
+Design : SYS_TOP
+Version: K-2015.06
+Date   : Fri Oct 17 07:01:02 2025
+****************************************
+
+Operating Conditions: scmetro_tsmc_cl013g_rvt_ff_1p32v_m40c   Library: scmetro_tsmc_cl013g_rvt_ff_1p32v_m40c
+Wire Load Model Mode: top
+
+  Startpoint: cntrl/ALU_EN_reg
+              (rising edge-triggered flip-flop clocked by scan_clk)
+  Endpoint: alu/start_reg_reg
+            (rising edge-triggered flip-flop clocked by scan_clk)
+  Path Group: scan_clk
+  Path Type: min
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  cntrl/ALU_EN_reg/CK (SDFFRQX2M)                         0.00       0.00 r
+  cntrl/ALU_EN_reg/Q (SDFFRQX2M)                          0.35       0.35 r
+  cntrl/ALU_EN (SYS_CTRL_DATA_WIDTH8_ALU_OUT_WIDTH16_test_1)
+                                                          0.00       0.35 r
+  alu/ALU_EN (ALU_TOP_IN_DATA_WIDTH8_ARITHMETIC_WIDTH16_LOGIC_WIDTH8_SHIFT_WIDTH8_CMP_WIDTH2_test_1)
+                                                          0.00       0.35 r
+  alu/start_reg_reg/D (SDFFRQX2M)                         0.00       0.35 r
+  data arrival time                                                  0.35
+
+  clock scan_clk (rise edge)                              0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  clock uncertainty                                       0.10       0.10
+  alu/start_reg_reg/CK (SDFFRQX2M)                        0.00       0.10 r
+  library hold time                                      -0.16      -0.06
+  data required time                                                -0.06
+  --------------------------------------------------------------------------
+  data required time                                                -0.06
+  data arrival time                                                 -0.35
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.42
+
+
+1
